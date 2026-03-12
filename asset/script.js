@@ -219,8 +219,8 @@
     var photoFloatContainer = document.getElementById('photoFloatContainer');
 
     var letterData = {
-      title: 'Gửi Chị Diệu',
-      content: 'Chúc chị một ngày 8/3 thật nhiều niềm vui và hạnh phúc. Mong rằng nụ cười sẽ luôn ở trên môi chị, mọi điều tốt đẹp nhất sẽ đến với chị trong hôm nay và cả những ngày sau. Hy vọng chị sẽ luôn được yêu thương, trân trọng và sống thật hạnh phúc với những điều mình lựa chọn🌷.',
+      title: 'Gửi Xuân Nghi',
+      content: 'Chúc Xuân Nghi luôn có thật nhiều năng lượng và niềm vui trong cuộc sống. Mong rằng mỗi ngày của bạn đều trôi qua thật nhẹ nhàng, công việc thuận lợi và mọi điều tốt đẹp sẽ đến. Dù đôi khi có mệt mỏi thì cũng đừng quên nghỉ ngơi một chút nhé. Hy vọng bạn sẽ luôn giữ được nụ cười vì nó rất đẹp.',
       signature: '',
       flyingImages: [
         "photo1.jpg",
