@@ -1,0 +1,329 @@
+<!DOCTYPE html>
+<html lang="vi"><head><meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Happy Women's Day</title>
+  <meta name="description" content="Có người đã gửi cho bạn một món quà Women&#39;s Day đặc biệt. Chạm để mở và khám phá...">
+  <meta name="robots" content="noindex, nofollow">
+  <!-- Open Graph -->
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="">
+  <meta property="og:title" content="Women&#39;s Day Gift❤️">
+  <meta property="og:description" content="Có người đã gửi cho bạn một món quà Women&#39;s Day đặc biệt. Chạm để mở và khám phá...">
+  <meta property="og:image" content="">
+  <meta property="og:locale" content="vi_VN">
+  <!-- Twitter -->
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Women&#39;s Day Gift❤️">
+  <meta name="twitter:description" content="Có người đã gửi cho bạn một món quà Women&#39;s Day đặc biệt. Chạm để mở và khám phá...">
+  <meta name="twitter:image" content="">
+  <link href="https://fonts.googleapis.com/css2?family=Pacifico&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Pacifico&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="./asset/style.css">
+  <style>
+    @font-face {
+      font-family: 'Pacifico', cursive;
+      src: url('./asset/fonts/Pacifico-Regular.ttf') format('truetype');
+      font-weight: normal;
+      font-style: normal;
+    }
+  </style>
+  <!-- Preload ảnh bó hoa để load sớm, tránh hiện chậm sau hoa -->
+  <link rel="preload" as="image" href="./asset/wrapper_flower.webp">
+</head>
+
+<body class="not-loaded">
+  <!-- Overlay: nhắc xoay màn hình + nút khởi động nhạc -->
+  <div id="orientationOverlay" style="
+    position: fixed; inset: 0; z-index: 9999;
+    background: linear-gradient(135deg, #f472b6 0%, #a855f7 50%, #7c3aed 100%);
+    display: flex; align-items: center; justify-content: center;
+    flex-direction: column; gap: 28px; padding: 32px;
+  ">
+    <div style="text-align: center; max-width: 360px;">
+      <!-- Icon xoay điện thoại -->
+      <div style="margin-bottom: 16px;">
+        <div style="
+          width: 110px; height: 110px; border-radius: 50%;
+          background: white; display: inline-flex;
+          align-items: center; justify-content: center;
+          box-shadow: 0 4px 20px rgba(0,0,0,0.15);
+        ">
+          <img src="./asset/logo.webp" alt="Xoay ngang màn hình" style="
+            width: 80px; height: 80px; object-fit: contain;
+          ">
+        </div>
+      </div>
+      <p style="
+        color: #fff; font-size: 1.2rem; line-height: 1.7;
+        font-family: 'Pacifico', cursive;
+        margin: 0 0 8px 0; text-shadow: 0 2px 8px rgba(0,0,0,0.15);
+      ">Người đẹp đã sẵn sàng mở quà chưa ?</p>
+    </div>
+    <button id="btnDaHieu" type="button" style="
+      background: rgba(255,255,255,0.25); backdrop-filter: blur(8px);
+      color: white; border: 2px solid rgba(255,255,255,0.6); border-radius: 50px;
+      padding: 14px 40px; font-size: 1.05rem; font-weight: 700;
+      cursor: pointer; letter-spacing: 0.5px;
+      box-shadow: 0 4px 24px rgba(0,0,0,0.15);
+      transition: transform 0.15s, box-shadow 0.15s;
+    " onmouseover="this.style.transform= scale(1.05);" onmouseout="this.style.transform= scale(1);">
+      Mở quà thôi!
+    </button>
+  </div>
+
+  <!-- Audio giữ lại để phát nhạc -->
+  <audio id="audio-para-ti" src="7596244146980.mp3" loop=""></audio>
+  <div id="contenido-principal">
+    <div class="night"></div>
+    <div class="particles"></div>
+    <!-- Intro: chữ bằng hạt trên nền trang, sau đó ẩn đi rồi mới hiện bó hoa -->
+    <div class="intro" id="intro">
+      <p class="intro__text">Happy Women's Day 8/3</p>
+    </div>
+    <div class="shooting-stars">
+      <div class="shooting-star"></div>
+      <div class="shooting-star"></div>
+      <div class="shooting-star"></div>
+    </div>
+    <div class="flowers">
+      <div class="flower flower--1">
+        <div class="flower__leafs flower__leafs--1">
+          <div class="flower__leaf flower__leaf--1"></div>
+          <div class="flower__leaf flower__leaf--2"></div>
+          <div class="flower__leaf flower__leaf--3"></div>
+          <div class="flower__leaf flower__leaf--4"></div>
+          <div class="flower__leaf flower__leaf--5"></div>
+          <div class="flower__leaf flower__leaf--6"></div>
+          <div class="flower__center"></div>
+
+          <div class="flower__light flower__light--1"></div>
+          <div class="flower__light flower__light--2"></div>
+          <div class="flower__light flower__light--3"></div>
+          <div class="flower__light flower__light--4"></div>
+          <div class="flower__light flower__light--5"></div>
+          <div class="flower__light flower__light--6"></div>
+          <div class="flower__light flower__light--7"></div>
+          <div class="flower__light flower__light--8"></div>
+        </div>
+        <div class="flower__line">
+          <div class="flower__line__leaf flower__line__leaf--1"></div>
+          <div class="flower__line__leaf flower__line__leaf--2"></div>
+          <div class="flower__line__leaf flower__line__leaf--3"></div>
+          <div class="flower__line__leaf flower__line__leaf--4"></div>
+        </div>
+      </div>
+
+      <div class="flower flower--2">
+        <div class="flower__leafs flower__leafs--2">
+          <div class="flower__leaf flower__leaf--1"></div>
+          <div class="flower__leaf flower__leaf--2"></div>
+          <div class="flower__leaf flower__leaf--3"></div>
+          <div class="flower__leaf flower__leaf--4"></div>
+          <div class="flower__leaf flower__leaf--5"></div>
+          <div class="flower__leaf flower__leaf--6"></div>
+          <div class="flower__center"></div>
+
+          <div class="flower__light flower__light--1"></div>
+          <div class="flower__light flower__light--2"></div>
+          <div class="flower__light flower__light--3"></div>
+          <div class="flower__light flower__light--4"></div>
+          <div class="flower__light flower__light--5"></div>
+          <div class="flower__light flower__light--6"></div>
+          <div class="flower__light flower__light--7"></div>
+          <div class="flower__light flower__light--8"></div>
+        </div>
+        <div class="flower__line">
+          <div class="flower__line__leaf flower__line__leaf--1"></div>
+          <div class="flower__line__leaf flower__line__leaf--2"></div>
+          <div class="flower__line__leaf flower__line__leaf--3"></div>
+          <div class="flower__line__leaf flower__line__leaf--4"></div>
+        </div>
+      </div>
+
+      <div class="flower flower--3">
+        <div class="flower__leafs flower__leafs--3">
+          <div class="flower__leaf flower__leaf--1"></div>
+          <div class="flower__leaf flower__leaf--2"></div>
+          <div class="flower__leaf flower__leaf--3"></div>
+          <div class="flower__leaf flower__leaf--4"></div>
+          <div class="flower__leaf flower__leaf--5"></div>
+          <div class="flower__leaf flower__leaf--6"></div>
+          <div class="flower__center"></div>
+
+          <div class="flower__light flower__light--1"></div>
+          <div class="flower__light flower__light--2"></div>
+          <div class="flower__light flower__light--3"></div>
+          <div class="flower__light flower__light--4"></div>
+          <div class="flower__light flower__light--5"></div>
+          <div class="flower__light flower__light--6"></div>
+          <div class="flower__light flower__light--7"></div>
+          <div class="flower__light flower__light--8"></div>
+        </div>
+        <div class="flower__line">
+          <div class="flower__line__leaf flower__line__leaf--1"></div>
+          <div class="flower__line__leaf flower__line__leaf--2"></div>
+          <div class="flower__line__leaf flower__line__leaf--3"></div>
+          <div class="flower__line__leaf flower__line__leaf--4"></div>
+        </div>
+      </div>
+
+      <div class="flower flower--4">
+        <div class="flower__leafs flower__leafs--4">
+          <div class="flower__leaf flower__leaf--1"></div>
+          <div class="flower__leaf flower__leaf--2"></div>
+          <div class="flower__leaf flower__leaf--3"></div>
+          <div class="flower__leaf flower__leaf--4"></div>
+          <div class="flower__leaf flower__leaf--5"></div>
+          <div class="flower__leaf flower__leaf--6"></div>
+          <div class="flower__center"></div>
+
+          <div class="flower__light flower__light--1"></div>
+          <div class="flower__light flower__light--2"></div>
+          <div class="flower__light flower__light--3"></div>
+          <div class="flower__light flower__light--4"></div>
+          <div class="flower__light flower__light--5"></div>
+          <div class="flower__light flower__light--6"></div>
+          <div class="flower__light flower__light--7"></div>
+          <div class="flower__light flower__light--8"></div>
+        </div>
+        <div class="flower__line">
+          <div class="flower__line__leaf flower__line__leaf--1"></div>
+          <div class="flower__line__leaf flower__line__leaf--2"></div>
+          <div class="flower__line__leaf flower__line__leaf--3"></div>
+          <div class="flower__line__leaf flower__line__leaf--4"></div>
+        </div>
+      </div>
+
+      <div class="flower flower--5">
+        <div class="flower__leafs flower__leafs--5">
+          <div class="flower__leaf flower__leaf--1"></div>
+          <div class="flower__leaf flower__leaf--2"></div>
+          <div class="flower__leaf flower__leaf--3"></div>
+          <div class="flower__leaf flower__leaf--4"></div>
+          <div class="flower__leaf flower__leaf--5"></div>
+          <div class="flower__leaf flower__leaf--6"></div>
+          <div class="flower__center"></div>
+
+          <div class="flower__light flower__light--1"></div>
+          <div class="flower__light flower__light--2"></div>
+          <div class="flower__light flower__light--3"></div>
+          <div class="flower__light flower__light--4"></div>
+          <div class="flower__light flower__light--5"></div>
+          <div class="flower__light flower__light--6"></div>
+          <div class="flower__light flower__light--7"></div>
+          <div class="flower__light flower__light--8"></div>
+        </div>
+        <div class="flower__line">
+          <div class="flower__line__leaf flower__line__leaf--1"></div>
+          <div class="flower__line__leaf flower__line__leaf--2"></div>
+          <div class="flower__line__leaf flower__line__leaf--3"></div>
+          <div class="flower__line__leaf flower__line__leaf--4"></div>
+        </div>
+      </div>
+      <!-- Flores extra para el ramo -->
+      <div class="flower flower--6" style="left:20%;transform:rotate(-10deg);z-index:40;">
+        <div class="flower__leafs flower__leafs--6">
+          <div class="flower__leaf flower__leaf--1"></div>
+          <div class="flower__leaf flower__leaf--2"></div>
+          <div class="flower__leaf flower__leaf--3"></div>
+          <div class="flower__leaf flower__leaf--4"></div>
+          <div class="flower__leaf flower__leaf--5"></div>
+          <div class="flower__leaf flower__leaf--6"></div>
+          <div class="flower__center"></div>
+        </div>
+        <div class="flower__line"></div>
+      </div>
+      <div class="flower flower--7" style="left:80%;transform:rotate(15deg);z-index:40;">
+        <div class="flower__leafs flower__leafs--7">
+          <div class="flower__leaf flower__leaf--1"></div>
+          <div class="flower__leaf flower__leaf--2"></div>
+          <div class="flower__leaf flower__leaf--3"></div>
+          <div class="flower__leaf flower__leaf--4"></div>
+          <div class="flower__leaf flower__leaf--5"></div>
+          <div class="flower__leaf flower__leaf--6"></div>
+          <div class="flower__center"></div>
+        </div>
+        <div class="flower__line"></div>
+      </div>
+      <div class="flower flower--8" style="left:35%;transform:rotate(-25deg);z-index:30;">
+        <div class="flower__leafs flower__leafs--8">
+          <div class="flower__leaf flower__leaf--1"></div>
+          <div class="flower__leaf flower__leaf--2"></div>
+          <div class="flower__leaf flower__leaf--3"></div>
+          <div class="flower__leaf flower__leaf--4"></div>
+          <div class="flower__leaf flower__leaf--5"></div>
+          <div class="flower__leaf flower__leaf--6"></div>
+          <div class="flower__center"></div>
+        </div>
+        <div class="flower__line"></div>
+      </div>
+      <div class="flower flower--9" style="left:65%;transform:rotate(25deg);z-index:30;">
+        <div class="flower__leafs flower__leafs--9">
+          <div class="flower__leaf flower__leaf--1"></div>
+          <div class="flower__leaf flower__leaf--2"></div>
+          <div class="flower__leaf flower__leaf--3"></div>
+          <div class="flower__leaf flower__leaf--4"></div>
+          <div class="flower__leaf flower__leaf--5"></div>
+          <div class="flower__leaf flower__leaf--6"></div>
+          <div class="flower__center"></div>
+        </div>
+        <div class="flower__line"></div>
+      </div>
+    </div>
+    <div class="ramo">
+      <img src="./asset/wrapper_flower.webp" alt="Bó hoa">
+      </div>
+      <!-- Con thỏ đặt cạnh bó hoa -->
+      <div class="rabbit rabbit--left">
+        <img src="./asset/mewmew.webp" alt="Con thỏ trái">
+      </div>
+      <div class="rabbit rabbit--right">
+        <img src="./asset/mewmew.webp" alt="Con thỏ phải">
+      </div>
+    </div>
+
+    <!-- Lá thư trong bó hoa (đặt ngoài .ramo để tránh bị pointer-events: none) -->
+    <div class="letter">
+      <div class="letter-envelope">
+        <div class="letter-seal"></div>
+      </div>
+    </div>
+
+    <!-- Modal nội dung thư -->
+    <!-- SVG filter cho viền gợn sóng như lá cờ -->
+    <svg style="position:absolute;width:0;height:0;overflow:hidden" aria-hidden="true">
+      <defs>
+        <filter id="wavyBorder" x="-15%" y="-15%" width="130%" height="130%">
+          <feturbulence type="turbulence" baseFrequency="0.012 0.006" numOctaves="2" seed="5" result="noise"></feturbulence>
+          <fedisplacementmap in="SourceGraphic" in2="noise" scale="22" xChannelSelector="R" yChannelSelector="G"></fedisplacementmap>
+        </filter>
+        <filter id="wavyBorderLight" x="-10%" y="-10%" width="120%" height="120%">
+          <feturbulence type="turbulence" baseFrequency="0.015 0.008" numOctaves="2" seed="5" result="noise"></feturbulence>
+          <fedisplacementmap in="SourceGraphic" in2="noise" scale="8" xChannelSelector="R" yChannelSelector="G"></fedisplacementmap>
+        </filter>
+      </defs>
+    </svg>
+
+   <div class="letter-modal" id="letterModal">
+      <div class="letter-modal__backdrop"></div>
+      <div class="letter-modal__box-wrap">
+      <div class="letter-modal__box">
+        <button type="button" class="letter-modal__close" id="letterClose" aria-label="Đóng">×</button>
+        <h2 class="letter-modal__title" id="letterTitle">Gửi người tôi yêu thương nhất</h2>
+        <div class="letter-modal__content" id="letterContent"></div>
+        <div class="letter-modal__footer" id="letterModalFooter" style="display: none;">
+          <button type="button" class="letter-modal__btn-continue" id="letterBtnContinue">Tiếp tục</button>
+        </div>
+      </div>
+      </div>
+    </div>
+
+    <!-- Ảnh bay từ dưới lên (chỉ hiện sau khi bấm "Tiếp tục") -->
+    <div class="photo-float-container" id="photoFloatContainer"></div>
+
+    <script src="./asset/previewDB.js"></script>
+    <script src="./asset/script.js"></script>
+
+
+</div></body></html>
+   
